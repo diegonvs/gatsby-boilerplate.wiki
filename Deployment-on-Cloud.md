@@ -46,4 +46,4 @@ _Considering that you have installed `wedeploy` command line interface, if not, 
 
 Just fire 'we deploy' on `public/` and on `public/auth` folder to deploy your Gatsby Boilerplate instance to the cloud and see magic happening 
 
-![nossa](https://media.giphy.com/media/zIwIWQx12YNEI/giphy.gif)
+🔥 🔥 🔥 🔥 🔥 🌈 🌈 🌈 🌈 🌈 
