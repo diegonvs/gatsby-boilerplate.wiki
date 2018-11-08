@@ -41,7 +41,9 @@ Gatsby uses GraphQL to load data into project's React components during Server-S
 ##### Markdown Rendering
 On Gatsby Boilerplate all content that will be inserted on each page it's inserted using Markdown, the same content template language of Electric. Check [this](https://guides.github.com/features/mastering-markdown/) 3 minutes tutorial to be familiar with Markdown if you aren't familiar.
 
-##### Not least important
+Gatsby Boilerplate uses [Gatsby MDX](https://github.com/ChristopherBiscardi/gatsby-mdx) for render Markdown.
+
+##### Last but not least important
 - We don't use `layout` frontmatter variable as a variable to define what template can be used because Gatsby Boilerplate resolves it for us using the folder name. This variable is called internally `templateKey` if you want to check how it's implemented.
 
 - Note that, like Electric, our page URL is the same as the name of the correspondent Markdown file.
