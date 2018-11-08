@@ -2,7 +2,7 @@
 
 Hey, it's great to see you here! 💖 
 
-Here, in this article, I'll teach you how to deploy your website started from Gatsby Boilerplate on [WeDeploy](https://wedeploy.com) and in [Netlify](https://netlify.com).
+Here, in this article, I'll teach you how to deploy your website started from Gatsby Boilerplate on [WeDeploy](https://wedeploy.com).
 
 ### WeDeploy
 
