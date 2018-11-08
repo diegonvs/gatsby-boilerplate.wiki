@@ -1,4 +1,4 @@
-# Welcome to the gatsby-boilerplate wiki!
+# Welcome to the Gatsby Boilerplate wiki!
 
 ## Available articles:
 
