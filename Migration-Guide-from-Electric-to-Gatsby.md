@@ -3,14 +3,14 @@
 ## - What is? Maintainability?
 
 ### What is Electric and Gatsby?
-These platforms has been created to build static pages and help developers to create amazing websites using an established Front End architecture.
+These platforms have been created to build static pages and help developers to create amazing websites using an established Front End architecture.
 
 ### So, what the status of this platforms?
-Gatsby is maintained by a powerful community and it's made by super community-backed tools like React and GraphQL. Actually(November, 2018) a lot of websites were built using this tool, check this [link](https://www.gatsbyjs.org/showcase/) for Gatsby's showcase.
+Gatsby is maintained by a powerful community and it's made by super community-backed tools like React and GraphQL. Actually(November 2018) a lot of websites were built using this tool, check this [link](https://www.gatsbyjs.org/showcase/) for Gatsby's showcase.
 
-Electric was maintained by Liferay using some internal tools like Metal.js and Senna.js to be a sandbox for this tools. However, Liferay had discontinued this project due internal decisions.
+Electric was maintained by Liferay using some internal tools like Metal.js and Senna.js to be a sandbox for this tools. However, Liferay had discontinued this project due to internal decisions.
 
-> Therefore, Liferay decided create a simple project to ease the experience to migrate a project from a discontinued project to an existing. Called [Gatsby Boilerplate](https://www.github.com/diegonvs/gatsby-boilerplate).
+> Therefore, Liferay decided to create a simple project to ease the experience to migrate a project from a discontinued project to an existing. Called [Gatsby Boilerplate](https://www.github.com/diegonvs/gatsby-boilerplate).
 
 ## - Let's start the migration!
 
@@ -19,32 +19,32 @@ Electric was maintained by Liferay using some internal tools like Metal.js and S
 > Using Gatsby Boilerplate to migrate you will note that:
 
 #### Styling:
-Electric uses Marble.css as a base for his components, however this project isn't too acessible to community and with Liferay Cloud this CSS framework probably will be discontinued to use only Clay.css as base. Clay is a CSS framework developed by Liferay to create the company products and is backed by a great internal and community team that maintains this project. You could use other CSS framework, setting `gatsby-plugin-sass` to another CSS framework package.
+Electric uses Marble.css as a base for his components, however, this project isn't too accessible to the community and with Liferay Cloud this CSS framework probably will be discontinued to use only Clay.css as base. Clay is a CSS framework developed by Liferay to create the company products and is backed by a great internal and community team that maintains this project. You could use another CSS framework, setting `gatsby-plugin-sass` to another CSS framework package.
 
 #### Structure:
 
 ##### `Content` folder
-For changes on content you could use the `content` folder located on the root of the generated project. Note that markdown receive some variables(called `frontmatter`) on top of the file, we will use a lot of them to personalize content, rules of visualization and website integration with services like Auth for example.
-Note that we have a folder for each template and each template have his particularities.
+For changes on content, you could use the `content` folder located on the root of the generated project. Note that markdown receives some variables(called `frontmatter`) on top of the file, we will use a lot of them to personalize content, rules of visualization and website integration with services like Auth for example.
+Note that we have a folder for each template and each template has his particularities.
 
->Note that this page is exacly the same as `pages` folder on Electric.
+>Note that this page is exactly the same as `pages` folder on Electric.
 
 ##### `Pages` folder
 We could create static OOTB(out of the box, without a template) pages using this folder. Check this [link](https://www.gatsbyjs.org/docs/creating-and-modifying-pages/).
 
 ##### `Static` folder
-Here, we can host our static assets, like images, videos, json to our application consume. Note that during build proccess all folders and files will be served on the root of the output build folder, called `public`.
+Here, we can host our static assets, like images, videos, JSON to our application consume. Note that during build process all folders and files will be served on the root of the output build folder, called `public`.
 
 ##### GraphQL
-Gatsby uses GraphQL to load data into project's React components during Server Side Rendering, check this [link](https://www.gatsbyjs.org/docs/querying-with-graphql/), thereby, you must be familiar with this tool to provide better customizations(like new frontmatter fields, API changes) for your webapp.
+Gatsby uses GraphQL to load data into project's React components during Server-Side Rendering, check this [link](https://www.gatsbyjs.org/docs/querying-with-graphql/), thereby, you must be familiar with this tool to provide better customizations(like new frontmatter fields, API changes) for your web app.
 
 ##### Markdown Rendering
 On Gatsby Boilerplate all content that will be inserted on each page it's inserted using Markdown, the same content template language of Electric. Check [this](https://guides.github.com/features/mastering-markdown/) 3 minutes tutorial to be familiar with Markdown if you aren't familiar.
 
 ##### Not least important
-- We don't use `layout` frontmatter variable as a variable to define what template can be used because Gatsby Boilerplate resolve it for us using the folder name. This variable is called internally `templateKey` if you want to check how it's implemented.
+- We don't use `layout` frontmatter variable as a variable to define what template can be used because Gatsby Boilerplate resolves it for us using the folder name. This variable is called internally `templateKey` if you want to check how it's implemented.
 
-- Note that, as Electric, our page URL is the same of the name of the correspondent Markdown file.
+- Note that, like Electric, our page URL is the same as the name of the correspondent Markdown file.
 
 #### Start migrating content from `Blog` Template:
 We could migrate all our content to blog using the `content` folder as mentioned before.
@@ -153,15 +153,3 @@ If you want disable the default zopfli plugin to compress our files just remove 
 Gatsby uses a standard to define [enviroment variables](https://en.wikipedia.org/wiki/Environment_variable) on his code.
 
 You can provide environment variables to your site to customise it’s behaviour in different environments. Gatsby Boilerplate offers two possible files: `.env.production` which is used to set enviroment variables on production and `.env.development` that can be used to set enviroment variables on development.
-
-Gatsby Boilerplate uses the following enviroment variables:
-
-- `ALGOLIA_API_KEY` is used to set the API Key for [Algolia search](https://www.algolia.com/doc/guides/security/api-keys/) service.
-- `ALGOLIA_INDEX_NAME` is used to set another one necessary Algolia credential to use the service.
-- `GA_TRACKING_ID` is used to set the tracking ID for Google Analytics track your app using `gatsby-google-analytics` plugin.
-- `GITHUB_REPO` is used to make references of a repo that have been passed to some components like Footer, Navigation...
-- `PROJECT_NAME` is used to define some titles on page. Default value: `Gatsby Boilerplate`.
-- `WEDEPLOY_AUTH_SERVICE_URL` is used to set your WeDeploy auth service url. More infos on this [link](https://wedeploy.com/tutorials/auth-web/get-started/)
-- `WEDEPLOY_MASTER_TOKEN` is used to set your WeDeploy project's master token.
-
-For more information to improve this file, check this [guide](https://www.gatsbyjs.org/docs/environment-variables/).
