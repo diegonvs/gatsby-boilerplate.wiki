@@ -95,9 +95,9 @@ frontmatter:
 - `redirect` is an optional `frontmatter` that can be used to redirect a route or page to another. When you are trying to access a page route, this page will redirect you for another that had been described on `redirect` frontmatter.
 
 Search Component:
-- Seach Component was removed because isn't working in a adequated way. [Algolia search](https://www.algolia.com/) was inserted to provide this search service. To enable Algolia search on your template you can set `ALGOLIA_API_KEY` and `ALGOLIA_INDEX_NAME` enviroments variables on .env files.
+- Seach Component was removed because isn't working in an adequated way. [Algolia search](https://www.algolia.com/) was inserted to provide this search service. To enable Algolia search on your template you can set `ALGOLIA_API_KEY` and `ALGOLIA_INDEX_NAME` environments variables on .env files.
 
-More infos you could view .env files section
+More info you could view .env files section
 
 > We could use Code Tabs with an option to copy our code using the default markdown code notation.
 For example: 
@@ -112,7 +112,7 @@ For example:
 
 #### Start migrating content from `Updates` Template:
 
-We could use the same Markdown `frontmatter` to made changes on Updates template. 
+We could use the same Markdown `frontmatter` to make changes on the Updates template. 
 
 #### Start migrating content from `Tutorials` Template
 
@@ -122,34 +122,34 @@ Note that Tutorials template was renamed to `Onboarding` due usage on Onboarding
 frontmatter:
 - `stepNumber` frontmatter variable is a number that you can provide to order your markdown files in steps.
 - `time` frontmatter was removed because this time to read is calculated internally, however, the time to read component wasn't completed yet.
-- `buttonTitle` was removed because is unused in most of projects.
+- `buttonTitle` was removed because is unused in most of the projects.
 
 
 ## - Additional features
 
 ### Auth
-If you want restrict a page, you can use `needsAuth` frontmatter on the top of any markdown file. When you set to true, this page will be restricted for private users only.
+If you want to restrict a page, you can use `needsAuth` frontmatter on the top of any markdown file. When you set to true, this page will be restricted for private users only.
 
-This authentication is provided by a [WeDeploy Auth](https://wedeploy.com/docs/auth/getting-started/) service that can be setted on a `.env.production` or `.env.development` file. These files configuration will be explained in next section.
+This authentication is provided by a [WeDeploy Auth](https://wedeploy.com/docs/auth/getting-started/) service that can be set on a `.env.production` or `.env.development` file. These files configuration will be explained in the next section.
 
 ### Progressive Web App support
-Gatsby Boilerplate is a Progressive Web App,  if you aren't familiar with these term, check this [link](https://developers.google.com/web/progressive-web-apps/).
+Gatsby Boilerplate is a Progressive Web App,  if you aren't familiar with this term, check this [link](https://developers.google.com/web/progressive-web-apps/).
 
-During the development this boilerplate was battle tested to turns it into a real PWA covering all  [PWA checklist](https://developers.google.com/web/progressive-web-apps/checklist).
+During the development, this boilerplate was battle tested to turns it into a real PWA covering all  [PWA checklist](https://developers.google.com/web/progressive-web-apps/checklist).
 
-We could personalize our [progressive web app manifest file](https://developers.google.com/web/fundamentals/web-app-manifest/?hl=en) changing the values on `gatsby-config.js` file. 
+We could personalize our [progressive web app manifest file](https://developers.google.com/web/fundamentals/web-app-manifest/?hl=en) changing the values on `Gatsby-config.js` file. 
 
->PS: this files will be created only in build time, when you perform a `gatsby build`.
+>PS: this files will be created only in build time when you perform a `gatsby build`.
 
 ### Offline Support
-We could personalize what type of files we can cache on `gatsby-config.js` file on `gatsby-plugin-offline` options. 
+We could personalize what type of files we can cache on `Gatsby-config.js` file on `gatsby-plugin-offline` options. 
 Default extensions are: `js,jpg,png,gif,html,css,svg`
 
 ### GZIP compression
-If you want disable the default zopfli plugin to compress our files just remove `gatsby-plugin-zopfli` on `gatsby-config.js` .
+If you want to disable the default zopfli plugin to compress our files just remove `gatsby-plugin-zopfli` on `Gatsby-config.js`.
 
 
 ## Config and enviroment(.env) files
 Gatsby uses a standard to define [enviroment variables](https://en.wikipedia.org/wiki/Environment_variable) on his code.
 
-You can provide environment variables to your site to customise it’s behaviour in different environments. Gatsby Boilerplate offers two possible files: `.env.production` which is used to set enviroment variables on production and `.env.development` that can be used to set enviroment variables on development.
+You can provide environment variables to your site to customize its behavior in different environments. Gatsby Boilerplate offers two possible files: `.env.production` which is used to set environment variables on production and `.env.development` that can be used to set environment variables on development.
